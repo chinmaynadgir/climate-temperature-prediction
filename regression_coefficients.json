@@ -1,0 +1,424 @@
+{
+  "global": {
+    "coefficient": 0.0004879032621412705,
+    "intercept": 0.02554753526051723
+  },
+  "countries": {
+    "Afghanistan": {
+      "coefficient": 0.0008038880406774778,
+      "intercept": -0.15573103993102777
+    },
+    "Algeria": {
+      "coefficient": 0.000855796926695278,
+      "intercept": -0.14797769094566782
+    },
+    "Angola": {
+      "coefficient": 0.0006772608770413386,
+      "intercept": 0.07345304540866582
+    },
+    "Antarctica": {
+      "coefficient": 0.0004355330200829626,
+      "intercept": 0.12201875132231288
+    },
+    "Argentina": {
+      "coefficient": 0.0003827072015436007,
+      "intercept": 0.08903023067840549
+    },
+    "Australia": {
+      "coefficient": 0.0005633126253295223,
+      "intercept": 0.07385511514878274
+    },
+    "Belarus": {
+      "coefficient": 0.0006777362702688399,
+      "intercept": -0.17590918217058837
+    },
+    "Benin": {
+      "coefficient": 0.0005759913812457236,
+      "intercept": 0.06853715610765765
+    },
+    "Bolivia": {
+      "coefficient": 0.0007389511468641673,
+      "intercept": 0.027659520973632
+    },
+    "Botswana": {
+      "coefficient": 0.0008161338606361856,
+      "intercept": 0.04350485825150452
+    },
+    "Brazil": {
+      "coefficient": 0.0006561352546758645,
+      "intercept": 0.03418050775522996
+    },
+    "Bulgaria": {
+      "coefficient": 0.0007385494342629923,
+      "intercept": -0.3129404732717139
+    },
+    "Burkina_Faso": {
+      "coefficient": 0.0006725073870766619,
+      "intercept": 0.07775660928550343
+    },
+    "Cameroon": {
+      "coefficient": 0.0005898159530324218,
+      "intercept": 0.040670890195839804
+    },
+    "Canada": {
+      "coefficient": 0.0010352997695191745,
+      "intercept": 0.019217212269295958
+    },
+    "Central_African_Rep.": {
+      "coefficient": 0.0006172393079576753,
+      "intercept": 0.05198624531363161
+    },
+    "Chad": {
+      "coefficient": 0.0008119631318349909,
+      "intercept": -0.021595755310805487
+    },
+    "Chile": {
+      "coefficient": 0.00038007865666505117,
+      "intercept": 0.048602853135861324
+    },
+    "China": {
+      "coefficient": 0.000736932687119691,
+      "intercept": -0.17713896135967178
+    },
+    "Colombia": {
+      "coefficient": 0.0005589182030059326,
+      "intercept": -0.013026036730783841
+    },
+    "Congo": {
+      "coefficient": 0.0005327560063934869,
+      "intercept": 0.005992872368940083
+    },
+    "Cuba": {
+      "coefficient": 0.0005993011142595516,
+      "intercept": -0.03959067648220849
+    },
+    "Czechia": {
+      "coefficient": 0.0006391814216794113,
+      "intercept": -0.12394342077137088
+    },
+    "C\u00f4te_d'Ivoire": {
+      "coefficient": 0.0005848355841075972,
+      "intercept": 0.13804847292090217
+    },
+    "Dem._Rep._Congo": {
+      "coefficient": 0.0005723579314360784,
+      "intercept": -0.011612720545807309
+    },
+    "Ecuador": {
+      "coefficient": 0.0005085424312313181,
+      "intercept": -0.022866321704630543
+    },
+    "Egypt": {
+      "coefficient": 0.0008023914582632844,
+      "intercept": -0.1874979980684811
+    },
+    "Ethiopia": {
+      "coefficient": 0.0006339864341208801,
+      "intercept": 0.08593193247408226
+    },
+    "Fiji": {
+      "coefficient": 0.00039828114047753244,
+      "intercept": 0.04043892231311008
+    },
+    "Finland": {
+      "coefficient": 0.000632203773224757,
+      "intercept": -0.11368019608811075
+    },
+    "France": {
+      "coefficient": 0.0005701813826833493,
+      "intercept": -0.12064833537963271
+    },
+    "Gabon": {
+      "coefficient": 0.0005088824882404013,
+      "intercept": 0.02943598085218546
+    },
+    "Germany": {
+      "coefficient": 0.0005421525164093886,
+      "intercept": -0.14773352422502561
+    },
+    "Ghana": {
+      "coefficient": 0.0005806968925919315,
+      "intercept": 0.06263565433380602
+    },
+    "Greece": {
+      "coefficient": 0.0006599613243148655,
+      "intercept": -0.2589665259227384
+    },
+    "Greenland": {
+      "coefficient": 0.0005587645507349323,
+      "intercept": 0.1025435459393449
+    },
+    "Guinea": {
+      "coefficient": 0.0006652864045672743,
+      "intercept": 0.17069209005708874
+    },
+    "Guyana": {
+      "coefficient": 0.0005926289427417161,
+      "intercept": -0.12285450565488332
+    },
+    "Iceland": {
+      "coefficient": 0.0003798279362303868,
+      "intercept": 0.12046022113731819
+    },
+    "India": {
+      "coefficient": 0.0004762978703909322,
+      "intercept": -0.08129641828880085
+    },
+    "Indonesia": {
+      "coefficient": 0.0004895501086736023,
+      "intercept": 0.06323769959032288
+    },
+    "Iran": {
+      "coefficient": 0.0008158283785913728,
+      "intercept": -0.1240576322267688
+    },
+    "Iraq": {
+      "coefficient": 0.0008660875696115978,
+      "intercept": -0.15827723206037225
+    },
+    "Italy": {
+      "coefficient": 0.0007217014252908135,
+      "intercept": -0.12787677181772994
+    },
+    "Japan": {
+      "coefficient": 0.0007168716802733486,
+      "intercept": -0.16570719790681787
+    },
+    "Kazakhstan": {
+      "coefficient": 0.0008389167289227267,
+      "intercept": -0.19672944170699203
+    },
+    "Kenya": {
+      "coefficient": 0.0005520177614052699,
+      "intercept": 0.08615844440749165
+    },
+    "Kyrgyzstan": {
+      "coefficient": 0.0008522584721255786,
+      "intercept": -0.19349444541045369
+    },
+    "Laos": {
+      "coefficient": 0.0005768279131522003,
+      "intercept": -0.03830793743970784
+    },
+    "Libya": {
+      "coefficient": 0.0007938836232624876,
+      "intercept": -0.16968190623612833
+    },
+    "Madagascar": {
+      "coefficient": 0.0005297853282788312,
+      "intercept": 0.105901430301649
+    },
+    "Malaysia": {
+      "coefficient": 0.00047566319681777175,
+      "intercept": 0.04819871820153354
+    },
+    "Mali": {
+      "coefficient": 0.0008152179442690038,
+      "intercept": 0.00972073143844554
+    },
+    "Mauritania": {
+      "coefficient": 0.0008452040575058897,
+      "intercept": -0.029992837523375337
+    },
+    "Mexico": {
+      "coefficient": 0.000611667822094786,
+      "intercept": -0.07793458149290988
+    },
+    "Mongolia": {
+      "coefficient": 0.0008708928410918005,
+      "intercept": -0.12505829172910743
+    },
+    "Morocco": {
+      "coefficient": 0.0007182997654707903,
+      "intercept": -0.107353250571807
+    },
+    "Mozambique": {
+      "coefficient": 0.0006349361994733389,
+      "intercept": 0.11349589377595382
+    },
+    "Myanmar": {
+      "coefficient": 0.0004838266257128158,
+      "intercept": 0.10117306144730043
+    },
+    "Namibia": {
+      "coefficient": 0.0007649272376742681,
+      "intercept": 0.062285998769686546
+    },
+    "Nepal": {
+      "coefficient": 0.0005408291495061415,
+      "intercept": 0.15305517828411663
+    },
+    "New_Zealand": {
+      "coefficient": 0.0003739641882428926,
+      "intercept": 0.15021852709424743
+    },
+    "Niger": {
+      "coefficient": 0.0008650730397343118,
+      "intercept": -0.02387287510363212
+    },
+    "Nigeria": {
+      "coefficient": 0.0006554730208890023,
+      "intercept": 0.08958990235070563
+    },
+    "North_Korea": {
+      "coefficient": 0.0007931894196171022,
+      "intercept": -0.15355556365009448
+    },
+    "Norway": {
+      "coefficient": 0.0005159173658396007,
+      "intercept": 0.03143876598513928
+    },
+    "Oman": {
+      "coefficient": 0.0007775402040465861,
+      "intercept": 0.00633461439386096
+    },
+    "Pakistan": {
+      "coefficient": 0.0007497802797984515,
+      "intercept": -0.1148058709552483
+    },
+    "Panama": {
+      "coefficient": 0.0005397323797211416,
+      "intercept": -0.007719505713564945
+    },
+    "Papua_New_Guinea": {
+      "coefficient": 0.00044281195141822707,
+      "intercept": 0.024770197589412346
+    },
+    "Paraguay": {
+      "coefficient": 0.000688989016529301,
+      "intercept": 0.17511663634293917
+    },
+    "Peru": {
+      "coefficient": 0.0005784432165961917,
+      "intercept": -0.046188589160049975
+    },
+    "Philippines": {
+      "coefficient": 0.0005022179206213309,
+      "intercept": 0.0523516416680504
+    },
+    "Poland": {
+      "coefficient": 0.0005941205042573812,
+      "intercept": -0.14041364222920383
+    },
+    "Romania": {
+      "coefficient": 0.0007673731545269721,
+      "intercept": -0.29275011350182334
+    },
+    "Russia": {
+      "coefficient": 0.0009532658347427962,
+      "intercept": 0.1632860022458973
+    },
+    "S._Sudan": {
+      "coefficient": 0.0006422685138476027,
+      "intercept": 0.07975984199581132
+    },
+    "Saudi_Arabia": {
+      "coefficient": 0.0009322281278816493,
+      "intercept": -0.05372092574146259
+    },
+    "Senegal": {
+      "coefficient": 0.0007197085695565247,
+      "intercept": 0.10427215504214105
+    },
+    "Somalia": {
+      "coefficient": 0.0005347315082161188,
+      "intercept": 0.05726315663486581
+    },
+    "Somaliland": {
+      "coefficient": 0.0006463121701276413,
+      "intercept": 0.04052616078083948
+    },
+    "South_Africa": {
+      "coefficient": 0.0006069340709893155,
+      "intercept": 0.13589913442074608
+    },
+    "Spain": {
+      "coefficient": 0.0006632479109145873,
+      "intercept": -0.11216326279578759
+    },
+    "Sudan": {
+      "coefficient": 0.0008735329434266463,
+      "intercept": -0.03825295665640982
+    },
+    "Suriname": {
+      "coefficient": 0.0006172033197208844,
+      "intercept": -0.1494524084871668
+    },
+    "Sweden": {
+      "coefficient": 0.0004976367038290198,
+      "intercept": -0.07767490484890349
+    },
+    "Syria": {
+      "coefficient": 0.0007979778315901183,
+      "intercept": -0.1830438447884336
+    },
+    "Tajikistan": {
+      "coefficient": 0.0008389800129197044,
+      "intercept": -0.18634435980923492
+    },
+    "Tanzania": {
+      "coefficient": 0.0005466846717590152,
+      "intercept": 0.10606020783879289
+    },
+    "Thailand": {
+      "coefficient": 0.0005944081819496013,
+      "intercept": 0.10044698853768153
+    },
+    "Tunisia": {
+      "coefficient": 0.0007177730313822039,
+      "intercept": -0.2050622303471077
+    },
+    "Turkey": {
+      "coefficient": 0.0007257320079777689,
+      "intercept": -0.27883998419297373
+    },
+    "Turkmenistan": {
+      "coefficient": 0.0006917578713789178,
+      "intercept": -0.17741357203578567
+    },
+    "Uganda": {
+      "coefficient": 0.00048033444267320117,
+      "intercept": -0.001140549952415082
+    },
+    "Ukraine": {
+      "coefficient": 0.0007310047969105351,
+      "intercept": -0.3083671607600128
+    },
+    "United_Kingdom": {
+      "coefficient": 0.0002156301562429559,
+      "intercept": -0.025870498493155314
+    },
+    "United_States_of_America": {
+      "coefficient": 0.0007325876704512262,
+      "intercept": -0.31881990860307086
+    },
+    "Uruguay": {
+      "coefficient": 0.00031534164799604464,
+      "intercept": 0.0807551335732214
+    },
+    "Uzbekistan": {
+      "coefficient": 0.0007211754109593627,
+      "intercept": -0.19893054633709495
+    },
+    "Venezuela": {
+      "coefficient": 0.000674026451738367,
+      "intercept": -0.029459286530662765
+    },
+    "Vietnam": {
+      "coefficient": 0.0005912192155869928,
+      "intercept": -0.022751029868429473
+    },
+    "Yemen": {
+      "coefficient": 0.0008099620666249497,
+      "intercept": 0.02285415796138146
+    },
+    "Zambia": {
+      "coefficient": 0.0007171373943704222,
+      "intercept": 0.07259416970817478
+    },
+    "Zimbabwe": {
+      "coefficient": 0.0007487145069059964,
+      "intercept": 0.02735779962337992
+    }
+  }
+}
